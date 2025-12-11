@@ -1,0 +1,313 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luau Architect | Roblox Scripter Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.03) 0px, transparent 50%), 
+                radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.03) 0px, transparent 50%);
+        }
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .glass-panel {
+            background: rgba(20, 20, 20, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .code-glass {
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444; 
+        }
+        .cursor-blink {
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body class="text-neutral-400 antialiased selection:bg-emerald-500/20 selection:text-emerald-400 relative overflow-x-hidden">
+
+    <div class="fixed inset-0 z-0 pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-emerald-900/10 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-violet-900/10 rounded-full blur-[120px]"></div>
+        <div class="absolute top-[20%] right-[20%] w-[20%] h-[20%] bg-blue-900/5 rounded-full blur-[80px]"></div>
+        <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-[0.03]"></div>
+    </div>
+
+    <nav class="fixed top-0 left-0 right-0 z-50 px-6 py-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="glass-panel rounded-full px-6 py-3 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <div class="w-3 h-3 rounded-full bg-emerald-500 shadow-[0_0_10px_rgba(16,185,129,0.5)]"></div>
+                    <span class="text-neutral-200 font-semibold tracking-tight text-sm">imNoty<span class="text-neutral-500">.LUA</span></span>
+                </div>
+                <div class="hidden md:flex items-center gap-8 text-xs font-medium tracking-wide">
+                    <a href="#about" class="hover:text-white transition-colors">/ABOUT</a>
+                    <a href="#stack" class="hover:text-white transition-colors">/STACK</a>
+                    <a href="#games" class="hover:text-white transition-colors">/GAMES</a>
+                </div>
+                <a href="#contact" class="flex items-center gap-2 text-xs font-medium text-neutral-200 hover:text-white transition-colors">
+                    <span>CONTACT</span>
+                    <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative z-10 pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="grid lg:grid-cols-2 gap-16 items-center mb-32">
+                <div class="order-2 lg:order-1 space-y-8">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-mono">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        Open for Commissions
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-medium tracking-tight text-white leading-[1.1]">
+                        Architecting <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-neutral-200 to-neutral-600">Virtual Worlds.</span>
+                    </h1>
+                    
+                    <p class="text-lg text-neutral-400 max-w-md leading-relaxed">
+                        Specialized in robust Luau backend systems, secure networking, and immersive gameplay mechanics on the Roblox platform.
+                    </p>
+
+                    <div class="flex items-center gap-4 pt-2">
+                        <button class="group relative px-6 py-3 bg-neutral-100 hover:bg-white text-black text-sm font-semibold rounded-lg transition-all overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"></div>
+                            <span class="flex items-center gap-2">
+                                View Projects <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </span>
+                        </button>
+                        <button class="px-6 py-3 glass-panel hover:bg-white/5 text-neutral-300 text-sm font-medium rounded-lg transition-colors flex items-center gap-2 border border-neutral-800">
+                            <i data-lucide="github" class="w-4 h-4"></i> GitHub
+                        </button>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2 relative">
+                    <div class="absolute -inset-1 bg-gradient-to-tr from-emerald-500/20 to-violet-500/20 rounded-xl blur-lg opacity-50"></div>
+                    <div class="code-glass rounded-xl overflow-hidden shadow-2xl relative">
+                        <div class="bg-white/5 px-4 py-3 flex items-center justify-between border-b border-white/5">
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500/20 border border-red-500/50"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500/20 border border-yellow-500/50"></div>
+                                <div class="w-3 h-3 rounded-full bg-emerald-500/20 border border-emerald-500/50"></div>
+                            </div>
+                            <div class="text-[10px] font-mono text-neutral-500">GameService.luau</div>
+                        </div>
+                        <div class="p-6 font-mono text-xs md:text-sm leading-relaxed overflow-x-auto">
+                            <div class="flex gap-4">
+                                <div class="text-neutral-700 select-none text-right">
+                                    1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15<br>16<br>17<br>18
+                                </div>
+                                <div class="text-neutral-300">
+                                    <span class="text-violet-400">local</span> <span class="text-blue-300">ReplicatedStorage</span> = game:<span class="text-yellow-300">GetService</span>(<span class="text-emerald-300">"ReplicatedStorage"</span>)<br>
+                                    <span class="text-violet-400">local</span> <span class="text-blue-300">imNoty</span> = <span class="text-yellow-300">require</span>(<span class="text-blue-300">ReplicatedStorage</span>.Packages.imNoty)<br>
+                                    <br>
+                                    <span class="text-violet-400">type</span> <span class="text-blue-300">ServiceConfig</span>&lt;<span class="text-orange-400">T</span>&gt; = {<br>
+                                    &nbsp;&nbsp;Name: <span class="text-orange-400">string</span>,<br>
+                                    &nbsp;&nbsp;Client: <span class="text-orange-400">T</span>?,<br>
+                                    &nbsp;&nbsp;[<span class="text-orange-400">any</span>]: <span class="text-orange-400">any</span>,<br>
+                                    }<br>
+                                    <br>
+                                    <span class="text-violet-400">local</span> <span class="text-blue-300">GameService</span> = <span class="text-blue-300">imNoty</span>.<span class="text-yellow-300">createService</span>&lt;<span class="text-blue-300">ServiceConfig</span>&lt;{}&gt;&gt;({<br>
+                                    &nbsp;&nbsp;Name = <span class="text-emerald-300">"GameService"</span>,<br>
+                                    &nbsp;&nbsp;Client = {},<br>
+                                    })<br>
+                                    <br>
+                                    <span class="text-violet-400">function</span> <span class="text-blue-300">GameService</span>:<span class="text-yellow-300">onInit</span>(): ()<br>
+                                    &nbsp;&nbsp;<span class="text-blue-400">self</span>:<span class="text-yellow-300">startRoundCycle</span>()<br>
+                                    <span class="text-violet-400">end</span><br>
+                                    <br>
+                                    <span class="text-violet-400">return</span> <span class="text-blue-300">GameService</span><span class="inline-block w-2 h-4 bg-emerald-500 align-middle ml-1 cursor-blink"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-emerald-500/5 px-4 py-2 border-t border-emerald-500/10 flex justify-between items-center text-[10px] font-mono text-emerald-500/80">
+                            <span>STRICT</span>
+                            <span>Ln 17, Col 35</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="stack" class="mb-32">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-8 gap-4">
+                    <h2 class="text-2xl text-white font-medium tracking-tight">The Arsenal</h2>
+                    <div class="h-px bg-neutral-800 flex-grow ml-0 md:ml-8"></div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="glass-panel p-6 rounded-xl border border-white/5 hover:border-emerald-500/30 transition-colors group">
+                        <i data-lucide="box" class="w-6 h-6 text-neutral-500 group-hover:text-emerald-400 mb-4 transition-colors"></i>
+                        <h3 class="text-white font-medium mb-1">Luau</h3>
+                        <p class="text-xs text-neutral-500">Native Roblox Scripting</p>
+                    </div>
+                    <div class="glass-panel p-6 rounded-xl border border-white/5 hover:border-blue-500/30 transition-colors group">
+                        <i data-lucide="git-branch" class="w-6 h-6 text-neutral-500 group-hover:text-blue-400 mb-4 transition-colors"></i>
+                        <h3 class="text-white font-medium mb-1">Rojo</h3>
+                        <p class="text-xs text-neutral-500">External Sync Workflow</p>
+                    </div>
+                    <div class="glass-panel p-6 rounded-xl border border-white/5 hover:border-violet-500/30 transition-colors group">
+                        <i data-lucide="layers" class="w-6 h-6 text-neutral-500 group-hover:text-violet-400 mb-4 transition-colors"></i>
+                        <h3 class="text-white font-medium mb-1">imNoty</h3>
+                        <p class="text-xs text-neutral-500">Typed Service Framework</p>
+                    </div>
+                    <div class="glass-panel p-6 rounded-xl border border-white/5 hover:border-orange-500/30 transition-colors group">
+                        <i data-lucide="database" class="w-6 h-6 text-neutral-500 group-hover:text-orange-400 mb-4 transition-colors"></i>
+                        <h3 class="text-white font-medium mb-1">DataStore2</h3>
+                        <p class="text-xs text-neutral-500">Data Persistence</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="games" class="mb-32">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                    <div>
+                        <h2 class="text-3xl text-white font-medium tracking-tight mb-2">Contributed Worlds</h2>
+                        <p class="text-sm text-neutral-500">A collection of deployed experiences with active userbases.</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <div class="group relative rounded-xl bg-neutral-900 border border-white/5 overflow-hidden hover:border-white/10 transition-all duration-300 hover:shadow-2xl hover:shadow-emerald-900/10">
+                        <div class="aspect-video bg-neutral-800 relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?q=80&amp;w=1000&amp;auto=format&amp;fit=crop" alt="Cyber City" class="object-cover w-full h-full opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500 mix-blend-overlay">
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900 via-neutral-900/40 to-transparent"></div>
+                            <div class="absolute top-3 left-3">
+                                <span class="bg-black/50 backdrop-blur text-[10px] font-mono text-emerald-400 px-2 py-1 rounded border border-emerald-500/20">LIVE</span>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-medium text-white mb-2 group-hover:text-emerald-400 transition-colors">Neon Velocity</h3>
+                            <p class="text-sm text-neutral-400 mb-4 line-clamp-2">High-speed vehicle physics engine with custom chassis tuning and server-side lag compensation.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-[10px] bg-white/5 text-neutral-300 px-2 py-0.5 rounded border border-white/5">Physics</span>
+                                <span class="text-[10px] bg-white/5 text-neutral-300 px-2 py-0.5 rounded border border-white/5">OOP</span>
+                            </div>
+
+                            <a href="#" class="inline-flex items-center justify-between w-full text-xs font-medium text-white bg-white/5 hover:bg-white/10 px-4 py-2.5 rounded border border-white/5 transition-colors">
+                                <span>Play on Roblox</span>
+                                <i data-lucide="external-link" class="w-3 h-3 text-neutral-400"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="group relative rounded-xl bg-neutral-900 border border-white/5 overflow-hidden hover:border-white/10 transition-all duration-300 hover:shadow-2xl hover:shadow-violet-900/10">
+                        <div class="aspect-video bg-neutral-800 relative overflow-hidden">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" alt="Dungeon RPG" class="object-cover w-full h-full opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500 mix-blend-overlay">
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900 via-neutral-900/40 to-transparent"></div>
+                            <div class="absolute top-3 left-3">
+                                <span class="bg-black/50 backdrop-blur text-[10px] font-mono text-violet-400 px-2 py-1 rounded border border-violet-500/20">3.5M+ VISITS</span>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-medium text-white mb-2 group-hover:text-violet-400 transition-colors">Aether Chronicles</h3>
+                            <p class="text-sm text-neutral-400 mb-4 line-clamp-2">Complex RPG backend handling inventory replication, quest state machines, and combat hitboxes.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-[10px] bg-white/5 text-neutral-300 px-2 py-0.5 rounded border border-white/5">Datastores</span>
+                                <span class="text-[10px] bg-white/5 text-neutral-300 px-2 py-0.5 rounded border border-white/5">Networking</span>
+                            </div>
+
+                            <a href="#" class="inline-flex items-center justify-between w-full text-xs font-medium text-white bg-white/5 hover:bg-white/10 px-4 py-2.5 rounded border border-white/5 transition-colors">
+                                <span>Play on Roblox</span>
+                                <i data-lucide="external-link" class="w-3 h-3 text-neutral-400"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="group relative rounded-xl bg-neutral-900 border border-white/5 overflow-hidden hover:border-white/10 transition-all duration-300 hover:shadow-2xl hover:shadow-blue-900/10">
+                        <div class="aspect-video bg-neutral-800 relative overflow-hidden">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" alt="FPS Arena" class="object-cover w-full h-full opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500 mix-blend-overlay">
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900 via-neutral-900/40 to-transparent"></div>
+                            <div class="absolute top-3 left-3">
+                                <span class="bg-black/50 backdrop-blur text-[10px] font-mono text-blue-400 px-2 py-1 rounded border border-blue-500/20">BETA</span>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-medium text-white mb-2 group-hover:text-blue-400 transition-colors">Sector Zero</h3>
+                            <p class="text-sm text-neutral-400 mb-4 line-clamp-2">Tactical FPS framework featuring custom raycasting, recoil patterns, and lobby matchmaking.</p>
+                            
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-[10px] bg-white/5 text-neutral-300 px-2 py-0.5 rounded border border-white/5">Raycasting</span>
+                                <span class="text-[10px] bg-white/5 text-neutral-300 px-2 py-0.5 rounded border border-white/5">Math</span>
+                            </div>
+
+                            <a href="#" class="inline-flex items-center justify-between w-full text-xs font-medium text-white bg-white/5 hover:bg-white/10 px-4 py-2.5 rounded border border-white/5 transition-colors">
+                                <span>Play on Roblox</span>
+                                <i data-lucide="external-link" class="w-3 h-3 text-neutral-400"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <footer id="contact" class="border-t border-white/5 pt-16 pb-8">
+                <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
+                    <div>
+                        <h2 class="text-xl text-white font-medium tracking-tight mb-2">Ready to ship?</h2>
+                        <p class="text-sm text-neutral-500">Available for long-term projects and complex system architecture.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="p-3 bg-neutral-900 rounded-full border border-white/10 hover:border-white/20 hover:text-white transition-colors">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="p-3 bg-neutral-900 rounded-full border border-white/10 hover:border-white/20 hover:text-white transition-colors">
+                            <i data-lucide="message-square" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="p-3 bg-neutral-900 rounded-full border border-white/10 hover:border-white/20 hover:text-white transition-colors">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="mt-16 flex flex-col md:flex-row justify-between items-center text-xs text-neutral-600 gap-4">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-emerald-900 border border-emerald-500/20"></span>
+                        <span>All Systems Operational</span>
+                    </div>
+                    <p>© 2015/2025 imNoty.Lua.</p>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body></html>
